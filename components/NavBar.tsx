@@ -24,8 +24,9 @@ export function NavBar({ className = "" }: { className?: string }) {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <nav className="flex items-center justify-between h-20">
           <div className="flex-shrink-0 flex items-center">
-            <Link href="/" className="flex items-center">
+            <Link href="/" className="flex items-center gap-3">
                <Image src="/images/logo.jpeg" alt="Skanda Logo" width={48} height={48} className="object-contain rounded-full" />
+               <span className="font-bold text-emerald-deep text-lg hidden lg:block font-[family-name:var(--font-heading)] tracking-tight">Sri Skanda IIT and Medical Academy</span>
             </Link>
           </div>
           
