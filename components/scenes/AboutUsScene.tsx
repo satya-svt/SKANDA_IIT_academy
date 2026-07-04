@@ -55,19 +55,31 @@ export default function AboutUsScene() {
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* About Us Header */}
-        <ScrollReveal delay={0.1}>
-          <div className="text-center mb-16">
-            <h2 className="text-[10px] font-bold tracking-widest uppercase text-emerald-base mb-1.5">
-              About Us
-            </h2>
-            <h3 className="text-3xl md:text-5xl font-bold text-gray-900 mb-6 font-[family-name:var(--font-heading)]">
-              Shaping Future Leaders
-            </h3>
-            <p className="text-lg text-gray-600 max-w-2xl mx-auto leading-relaxed">
-              Sri Skanda IIT & Medical Academy is dedicated to transforming students into confident achievers through disciplined, concept-driven education.
-            </p>
+        <div className="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center mb-20">
+          <div className="order-2 lg:order-1">
+            <ScrollReveal delay={0.1}>
+              <h2 className="text-[10px] font-bold tracking-widest uppercase text-emerald-base mb-3">
+                About Us
+              </h2>
+              <h3 className="text-3xl md:text-5xl font-bold text-gray-900 mb-6 font-[family-name:var(--font-heading)] leading-tight">
+                Shaping Future <span className="text-emerald-base">Leaders</span>
+              </h3>
+              <p className="text-lg text-gray-600 max-w-xl leading-relaxed">
+                Sri Skanda IIT & Medical Academy is dedicated to transforming students into confident achievers through disciplined, concept-driven education. We provide the perfect environment for your academic journey.
+              </p>
+            </ScrollReveal>
           </div>
-        </ScrollReveal>
+          <div className="order-1 lg:order-2">
+            <ScrollReveal delay={0.3}>
+              <div className="relative w-full aspect-square md:aspect-[4/3] rounded-[2rem] overflow-hidden shadow-2xl">
+                <div className="absolute inset-0 bg-gray-200 animate-pulse flex items-center justify-center">
+                  <span className="text-gray-400 font-medium">Placeholder Image</span>
+                </div>
+                {/* <Image src="/placeholder-about.jpg" alt="About Us" fill className="object-cover" /> */}
+              </div>
+            </ScrollReveal>
+          </div>
+        </div>
 
         {/* About Us Cards */}
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-20">

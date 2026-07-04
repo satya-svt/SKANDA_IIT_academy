@@ -1,72 +1,99 @@
 "use client";
 
 import { ScrollReveal } from "@/components/react-bits/ScrollReveal";
-import Masonry from "@/components/react-bits/Masonry";
+import Image from "next/image";
+import { Calendar, ArrowRight } from "lucide-react";
 
-const activities = [
-  "Management Roles",
-  "Public Speaking",
-  "Presentations",
-  "Sports & Culturals",
-  "Physical & Mental Fitness",
-  "Boosts Self-Confidence",
-  "Uncovering Hidden Talents",
-];
-
-// Placeholder images for the Masonry gallery to match React Bits aesthetic
-const masonryItems = [
-  { id: 1, img: "https://picsum.photos/id/1015/600/900?grayscale", height: 400 },
-  { id: 2, img: "https://picsum.photos/id/1011/600/750?grayscale", height: 300 },
-  { id: 3, img: "https://picsum.photos/id/1020/600/800?grayscale", height: 500 },
-  { id: 4, img: "https://picsum.photos/id/1024/600/600?grayscale", height: 300 },
-  { id: 5, img: "https://picsum.photos/id/1025/600/900?grayscale", height: 450 },
-  { id: 6, img: "https://picsum.photos/id/1029/600/600?grayscale", height: 300 },
-  { id: 7, img: "https://picsum.photos/id/1033/600/800?grayscale", height: 400 },
-  { id: 8, img: "https://picsum.photos/id/1036/600/700?grayscale", height: 350 },
-  { id: 9, img: "https://picsum.photos/id/1039/600/900?grayscale", height: 450 },
+const events = [
+  {
+    title: "Annual Sports Meet",
+    desc: "A grand celebration of physical fitness and sportsmanship where students showcase their athletic talents.",
+    date: "December 15, 2026",
+    img: "https://picsum.photos/id/1015/800/600?grayscale",
+    align: "left",
+  },
+  {
+    title: "Science & Innovation Fair",
+    desc: "Encouraging young minds to present their innovative models and scientific projects to industry experts.",
+    date: "January 20, 2027",
+    img: "https://picsum.photos/id/1020/800/600?grayscale",
+    align: "right",
+  },
+  {
+    title: "Cultural Fest 2027",
+    desc: "A vibrant platform uncovering hidden talents in music, dance, public speaking, and fine arts.",
+    date: "February 10, 2027",
+    img: "https://picsum.photos/id/1011/800/600?grayscale",
+    align: "left",
+  },
 ];
 
 export default function CampusLife() {
   return (
-    <section id="campus" className="relative py-10 bg-transparent">
-      <div className="w-full max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="events" className="relative py-24 bg-[#0A1A12] overflow-hidden">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
-        <div className="mb-10 text-center max-w-2xl mx-auto">
-          <ScrollReveal>
-            <h2 className="text-[9px] font-bold tracking-widest uppercase text-emerald-base mb-1.5">
-              Events & Activities
+        {/* Header */}
+        <ScrollReveal>
+          <div className="text-center mb-20">
+            <h2 className="text-[10px] font-bold tracking-[0.2em] uppercase text-emerald-base mb-3">
+              Campus Life
             </h2>
-            <h3 className="text-xl md:text-2xl font-bold text-gray-900 leading-tight mb-3">
-              Our Activities
+            <h3 className="text-3xl md:text-5xl font-bold text-white mb-6 font-[family-name:var(--font-heading)] leading-tight">
+              Events & <span className="text-emerald-base">Activities</span>
             </h3>
-            <p className="text-[10px] font-semibold text-gray-500 uppercase tracking-wide mb-4">
-              Uses of Cultural Activities
+            <p className="text-lg text-gray-400 max-w-2xl mx-auto leading-relaxed">
+              Education goes beyond the classroom. Explore the vibrant cultural, academic, and sporting events that shape our students.
             </p>
-            
-            <ul className="flex flex-wrap justify-center gap-2">
-              {activities.map((act, i) => (
-                <li key={i} className="flex items-center gap-1.5 bg-white/50 backdrop-blur-sm px-2.5 py-1.5 rounded-lg border border-gray-100/50">
-                  <div className="w-3.5 h-3.5 rounded-full bg-emerald-100 flex items-center justify-center shrink-0">
-                    <svg className="w-2.5 h-2.5 text-emerald-base" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                      <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={3} d="M5 13l4 4L19 7" />
-                    </svg>
-                  </div>
-                  <span className="text-gray-700 text-[10px] font-medium">{act}</span>
-                </li>
-              ))}
-            </ul>
-          </ScrollReveal>
-        </div>
+          </div>
+        </ScrollReveal>
         
-        <div className="w-full h-[600px] md:h-[800px] relative mt-8">
-          <ScrollReveal delay={0.2} className="w-full h-full">
-            <Masonry 
-              items={masonryItems} 
-              animateFrom="bottom" 
-              scaleOnHover={true}
-              blurToFocus={true}
-            />
-          </ScrollReveal>
+        {/* Horizontal Event Cards */}
+        <div className="space-y-12 md:space-y-24">
+          {events.map((evt, i) => (
+            <ScrollReveal delay={0.2} key={i}>
+              <div className={`flex flex-col ${evt.align === 'right' ? 'md:flex-row-reverse' : 'md:flex-row'} gap-8 md:gap-16 items-center group`}>
+                
+                {/* Image Area */}
+                <div className="w-full md:w-1/2 relative rounded-3xl overflow-hidden shadow-2xl aspect-[4/3] md:aspect-[3/2]">
+                  <div className="absolute inset-0 bg-gray-800 animate-pulse"></div>
+                  {/* Using placeholder generic images */}
+                  <Image 
+                    src={evt.img}
+                    alt={evt.title}
+                    fill
+                    className="object-cover group-hover:scale-105 transition-transform duration-700 ease-in-out mix-blend-luminosity hover:mix-blend-normal opacity-80 group-hover:opacity-100"
+                  />
+                  {/* Hover Overlay */}
+                  <div className="absolute inset-0 bg-gradient-to-t from-[#0A1A12] via-transparent to-transparent opacity-60"></div>
+                </div>
+
+                {/* Text Area */}
+                <div className="w-full md:w-1/2 flex flex-col justify-center">
+                  <div className="inline-flex items-center gap-2 text-emerald-base font-semibold text-sm mb-4">
+                    <Calendar className="w-4 h-4" />
+                    <span>{evt.date}</span>
+                  </div>
+                  
+                  <h4 className="text-3xl md:text-4xl font-bold text-white mb-6 font-[family-name:var(--font-heading)] group-hover:text-gold-light transition-colors duration-300">
+                    {evt.title}
+                  </h4>
+                  
+                  <p className="text-gray-400 text-lg leading-relaxed mb-8">
+                    {evt.desc}
+                  </p>
+                  
+                  <div>
+                    <button className="flex items-center gap-2 text-white font-medium hover:text-emerald-base transition-colors group/btn">
+                      Read More
+                      <ArrowRight className="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" />
+                    </button>
+                  </div>
+                </div>
+
+              </div>
+            </ScrollReveal>
+          ))}
         </div>
 
       </div>

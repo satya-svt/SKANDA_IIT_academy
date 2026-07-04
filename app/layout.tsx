@@ -4,6 +4,7 @@ import "./globals.css";
 import { cn } from "@/lib/utils";
 import { LenisProvider } from "@/components/LenisProvider";
 import { ClickSpark } from "@/components/react-bits/ClickSpark";
+import { Footer } from "@/components/Footer";
 
 const geist = Geist({subsets:['latin'],variable:'--font-sans'});
 
@@ -56,10 +57,13 @@ export default function RootLayout({
         <meta name="theme-color" content="#004B23" />
         <link rel="icon" href="/images/logo.jpeg" />
       </head>
-      <body className="min-h-screen overflow-x-hidden">
+      <body className="min-h-screen overflow-x-hidden flex flex-col">
         <LenisProvider>
           <ClickSpark>
-            {children}
+            <div className="flex-1">
+              {children}
+            </div>
+            <Footer />
           </ClickSpark>
         </LenisProvider>
       </body>

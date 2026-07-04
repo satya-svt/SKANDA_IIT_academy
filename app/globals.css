@@ -1,16 +1,16 @@
 @import "tailwindcss";
 
 @theme {
-  --color-emerald-light: #1A7442;
-  --color-emerald-base: #004B23;
-  --color-emerald-deep: #003318;
+  --color-emerald-light: #1F5B42;
+  --color-emerald-base: #123524;
+  --color-emerald-deep: #0D261A;
   
-  --color-gold-light: #F4E285;
-  --color-gold-metallic: #C5962E;
-  --color-gold-warm: #E8C966;
+  --color-gold-light: #DFBB73;
+  --color-gold-metallic: #C89B3C;
+  --color-gold-warm: #B3862A;
   
-  --color-white-arch: #FAFAF8;
-  --color-white-off: #F0F0F0;
+  --color-white-arch: #FAF8F2;
+  --color-white-off: #EDF8F1;
 
   --color-bg-base: #FFFFFF;
   --color-border-subtle: #E5E7EB;
@@ -39,10 +39,23 @@
 
 @layer utilities {
   .bento-card {
-    @apply bg-white border border-gray-200 rounded-2xl overflow-hidden relative shadow-sm;
+    @apply bg-white border border-gray-100 rounded-2xl overflow-hidden relative shadow-sm;
   }
 
   .text-gold-gradient {
     @apply bg-clip-text text-transparent bg-gradient-to-r from-gold-metallic to-gold-warm;
+  }
+
+  .btn-premium {
+    @apply px-6 py-2.5 rounded-full bg-gradient-to-r from-emerald-base to-emerald-light text-white font-semibold shadow-md hover:shadow-lg hover:-translate-y-0.5 transition-all duration-300 relative overflow-hidden;
+  }
+  
+  .btn-premium::after {
+    content: '';
+    @apply absolute inset-0 bg-white/20 opacity-0 transition-opacity duration-300;
+  }
+  
+  .btn-premium:hover::after {
+    @apply opacity-100;
   }
 }
