@@ -57,13 +57,15 @@ export default function RootLayout({
         <meta name="theme-color" content="#004B23" />
         <link rel="icon" href="/images/logo.jpeg" />
       </head>
-      <body className="min-h-screen overflow-x-hidden flex flex-col">
+      <body className="antialiased">
         <LenisProvider>
           <ClickSpark>
-            <div className="flex-1">
-              {children}
+            <div className="flex flex-col min-h-screen">
+              <main className="flex-1">
+                {children}
+              </main>
+              <Footer />
             </div>
-            <Footer />
           </ClickSpark>
         </LenisProvider>
       </body>

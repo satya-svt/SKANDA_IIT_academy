@@ -6,7 +6,7 @@ import { Quote } from "lucide-react";
 
 export function InspirationSection() {
   return (
-    <section className="py-24 bg-white relative overflow-hidden">
+    <section className="py-24 bg-stone-50 relative overflow-hidden -mt-10">
       
       {/* Decorative background subtle pattern */}
       <div className="absolute inset-0 pointer-events-none opacity-[0.03]" style={{ backgroundImage: 'radial-gradient(circle at 2px 2px, black 1px, transparent 0)', backgroundSize: '40px 40px' }}></div>

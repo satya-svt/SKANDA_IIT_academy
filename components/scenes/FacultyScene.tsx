@@ -38,7 +38,11 @@ export default function FacultyScene() {
 
   return (
     <section id="faculty" className="relative py-24 bg-white overflow-hidden">
-      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      {/* Split Background Effect */}
+      <div className="absolute top-0 left-0 w-full h-[60%] bg-stone-100/50 rounded-b-[4rem] z-0"></div>
+
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
         <ScrollReveal>
           <div className="text-center mb-16">
