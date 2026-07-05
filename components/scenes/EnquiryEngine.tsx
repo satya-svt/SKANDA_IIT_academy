@@ -4,6 +4,12 @@ import { useState } from "react";
 import { ScrollReveal } from "@/components/react-bits/ScrollReveal";
 import { Phone, Mail, MapPin, Clock, ArrowRight, CheckCircle2 } from "lucide-react";
 
+const WhatsApp = ({ className }: { className?: string }) => (
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}>
+    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+  </svg>
+);
+
 export default function EnquiryEngine() {
   const [formState, setFormState] = useState<"idle" | "submitting" | "success" | "error">("idle");
   const [formData, setFormData] = useState({
@@ -71,9 +77,19 @@ export default function EnquiryEngine() {
                   <Phone className="w-6 h-6" />
                 </div>
                 <div>
-                  <h4 className="text-gray-900 font-bold mb-1">Phone</h4>
-                  <p className="text-gray-600 text-sm mb-0.5">+91 94944 07775</p>
-                  <p className="text-gray-600 text-sm">+91 94944 07776</p>
+                  <h4 className="text-gray-900 font-bold mb-2">Phone</h4>
+                  <div className="flex flex-col gap-1.5">
+                    <p className="text-gray-600 text-sm">
+                      <a href="tel:9494407775" className="hover:text-emerald-base transition-colors">+91 94944 07775</a>
+                    </p>
+                    <div className="flex items-center gap-1.5">
+                      <WhatsApp className="w-3.5 h-3.5 text-emerald-base" />
+                      <p className="text-gray-600 text-sm">
+                        <a href="https://wa.me/919494407776" target="_blank" rel="noopener noreferrer" className="hover:text-emerald-base transition-colors">+91 94944 07776</a>
+                        <span className="text-[10px] uppercase tracking-widest text-gray-400 ml-1">(WhatsApp)</span>
+                      </p>
+                    </div>
+                  </div>
                 </div>
               </div>
             </ScrollReveal>
