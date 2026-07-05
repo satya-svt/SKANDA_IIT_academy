@@ -52,7 +52,7 @@ export function NavBar({ className = "" }: { className?: string }) {
                <div className="relative overflow-hidden rounded-full ring-2 ring-white/20 group-hover:ring-gold-warm transition-all duration-300">
                  <Image src="/images/logo.jpeg" alt="Skanda Logo" width={scrolled ? 40 : 56} height={scrolled ? 40 : 56} className="object-contain transition-all duration-300" />
                </div>
-               <span className={`font-bold text-lg hidden lg:block font-[family-name:var(--font-heading)] tracking-tight transition-colors duration-300 ${scrolled ? 'text-white' : 'text-white drop-shadow-md'}`}>
+               <span className={`font-bold text-xs sm:text-sm md:text-base lg:text-lg font-[family-name:var(--font-heading)] tracking-tight transition-colors duration-300 leading-tight max-w-[160px] sm:max-w-xs md:max-w-none ${scrolled ? 'text-white' : 'text-white drop-shadow-md'}`}>
                  Sri Skanda IIT and Medical Academy
                </span>
             </Link>
