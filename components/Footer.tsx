@@ -18,6 +18,13 @@ const Instagram = ({ className }: { className?: string }) => (
   </svg>
 );
 
+const WhatsApp = ({ className }: { className?: string }) => (
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}>
+    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
+  </svg>
+);
+
+
 export function Footer() {
   return (
     <footer className="bg-emerald-deep pt-20 pb-10 border-t border-white/10 relative overflow-hidden">
@@ -101,9 +108,17 @@ export function Footer() {
                 <MapPin className="w-5 h-5 text-gold-warm shrink-0 mt-0.5" />
                 <span>5-17-12, Red Convent Street,<br/>Tuni, Andhra Pradesh - 533401</span>
               </li>
-              <li className="flex items-center gap-3 text-emerald-50/70 text-sm">
-                <Phone className="w-5 h-5 text-gold-warm shrink-0" />
-                <span>+91 94944 07775, +91 94944 07776</span>
+              <li className="flex flex-col gap-3 text-emerald-50/70 text-sm">
+                <div className="flex items-center gap-3">
+                  <Phone className="w-5 h-5 text-gold-warm shrink-0" />
+                  <a href="tel:9494407775" className="hover:text-gold-light transition-colors">+91 94944 07775</a>
+                </div>
+                <div className="flex items-center gap-3">
+                  <WhatsApp className="w-5 h-5 text-gold-warm shrink-0" />
+                  <a href="https://wa.me/919494407776" target="_blank" rel="noopener noreferrer" className="hover:text-gold-light transition-colors">
+                    +91 94944 07776 <span className="text-[10px] uppercase tracking-widest text-emerald-50/50 ml-1">(WhatsApp)</span>
+                  </a>
+                </div>
               </li>
               <li className="flex items-center gap-3 text-emerald-50/70 text-sm">
                 <Mail className="w-5 h-5 text-gold-warm shrink-0" />
