@@ -17,7 +17,7 @@ const topStudents = [
 
 export default function ResultsVault() {
   return (
-    <section id="results" className="relative py-24 bg-[#FAF9F6] overflow-hidden">
+    <section id="results" className="relative py-24 bg-transparent overflow-hidden">
       
       {/* Light premium background glow effects */}
       <div className="absolute top-0 left-1/4 w-96 h-96 bg-gold-warm opacity-5 rounded-full blur-[120px] pointer-events-none"></div>
