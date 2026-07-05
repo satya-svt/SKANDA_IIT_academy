@@ -30,7 +30,7 @@ const events = [
 
 export default function CampusLife() {
   return (
-    <section id="events" className="relative py-24 bg-slate-900 overflow-hidden">
+    <section id="events" className="relative py-24 bg-emerald-deep overflow-hidden">
       {/* Decorative Texture */}
       <div className="absolute inset-0 opacity-10 bg-[url('https://grainy-gradients.vercel.app/noise.svg')] mix-blend-overlay"></div>
       <div className="absolute inset-0 opacity-20 bg-gradient-to-t from-emerald-900/50 to-transparent"></div>
