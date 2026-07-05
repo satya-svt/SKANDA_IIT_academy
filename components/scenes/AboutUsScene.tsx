@@ -3,6 +3,7 @@
 import { ScrollReveal } from "@/components/react-bits/ScrollReveal";
 import { ScrollFloat } from "@/components/react-bits/ScrollFloat";
 import { CheckCircle2, Target, BookOpen, Users, Award, Shield, Lightbulb } from "lucide-react";
+import { AboutVideoSlider } from "@/components/AboutVideoSlider";
 
 const aboutCards = [
   { icon: Target, title: "Mission-Driven", description: "Delivering quality intermediate education with focus on competitive exam success" },
@@ -72,10 +73,7 @@ export default function AboutUsScene() {
           <div className="order-1 lg:order-2">
             <ScrollReveal delay={0.3}>
               <div className="relative w-full aspect-square md:aspect-[4/3] rounded-[2rem] overflow-hidden shadow-2xl">
-                <div className="absolute inset-0 bg-gray-200 animate-pulse flex items-center justify-center">
-                  <span className="text-gray-400 font-medium">Placeholder Image</span>
-                </div>
-                {/* <Image src="/placeholder-about.jpg" alt="About Us" fill className="object-cover" /> */}
+                <AboutVideoSlider />
               </div>
             </ScrollReveal>
           </div>
