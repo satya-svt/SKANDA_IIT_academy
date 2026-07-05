@@ -66,6 +66,22 @@ export default function ResultsVault() {
             </div>
           </ScrollReveal>
         </div>
+        {/* Results Video Showcase */}
+        <ScrollReveal delay={0.3}>
+          <div className="relative w-full aspect-video rounded-[2rem] overflow-hidden shadow-2xl mb-20 max-w-5xl mx-auto border border-gray-100 group">
+            <div className="absolute inset-0 bg-gray-200 animate-pulse flex items-center justify-center -z-10">
+              <span className="text-gray-400 font-medium">Loading Video...</span>
+            </div>
+            <video
+              src="/videos/results_compressed.mp4"
+              autoPlay
+              loop
+              muted
+              playsInline
+              className="w-full h-full object-cover transition-transform duration-[10000ms] ease-out group-hover:scale-105"
+            />
+          </div>
+        </ScrollReveal>
         
         {/* Toppers Grid */}
         <ScrollReveal delay={0.2}>

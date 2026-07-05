@@ -4,13 +4,30 @@ import { ScrollReveal } from "@/components/react-bits/ScrollReveal";
 import Image from "next/image";
 import { Calendar, ArrowRight } from "lucide-react";
 
-const events = [
+import { EventsMediaSlider, MediaItem } from "@/components/EventsMediaSlider";
+
+type EventItem = {
+  title: string;
+  desc: string;
+  date: string;
+  img: string;
+  align: "left" | "right";
+  mediaSequence?: MediaItem[];
+};
+
+const events: EventItem[] = [
   {
-    title: "Annual Sports Meet",
+    title: "Sports",
     desc: "A grand celebration of physical fitness and sportsmanship where students showcase their athletic talents.",
     date: "December 15, 2026",
     img: "https://picsum.photos/id/1015/800/600?grayscale",
     align: "left",
+    mediaSequence: [
+      { type: 'video', src: "/videos/sports_1.mp4" },
+      { type: 'video', src: "/videos/sports_2.mp4" },
+      { type: 'image', src: "/images/sports_3.jpg", durationMs: 6000 },
+      { type: 'image', src: "/images/sports_4.jpg", durationMs: 6000 },
+    ]
   },
   {
     title: "Science & Innovation Fair",
@@ -61,13 +78,20 @@ export default function CampusLife() {
                 {/* Image Area */}
                 <div className="w-full md:w-1/2 relative rounded-3xl overflow-hidden shadow-2xl aspect-[4/3] md:aspect-[3/2]">
                   <div className="absolute inset-0 bg-gray-800 animate-pulse"></div>
-                  {/* Using placeholder generic images */}
-                  <Image 
-                    src={evt.img}
-                    alt={evt.title}
-                    fill
-                    className="object-cover group-hover:scale-105 transition-transform duration-700 ease-in-out mix-blend-luminosity hover:mix-blend-normal opacity-80 group-hover:opacity-100"
-                  />
+                  
+                  {evt.mediaSequence ? (
+                    <div className="absolute inset-0 w-full h-full mix-blend-luminosity hover:mix-blend-normal opacity-80 group-hover:opacity-100 transition-all duration-700 ease-in-out">
+                      <EventsMediaSlider sequence={evt.mediaSequence} />
+                    </div>
+                  ) : (
+                    <Image 
+                      src={evt.img}
+                      alt={evt.title}
+                      fill
+                      className="object-cover group-hover:scale-105 transition-transform duration-700 ease-in-out mix-blend-luminosity hover:mix-blend-normal opacity-80 group-hover:opacity-100"
+                    />
+                  )}
+                  
                   {/* Hover Overlay */}
                   <div className="absolute inset-0 bg-gradient-to-t from-[#0A1A12] via-transparent to-transparent opacity-60"></div>
                 </div>
