@@ -2,9 +2,14 @@
 
 import { useState, useEffect, useRef, useCallback } from "react";
 
-const videos = [
-  "/videos/about_1.mp4",
-  "/videos/about_2.mp4",
+type MediaItem = 
+  | { type: 'video'; src: string }
+  | { type: 'image'; src: string; durationMs: number };
+
+const mediaSequence: MediaItem[] = [
+  { type: 'video', src: "/videos/about_1.mp4" },
+  { type: 'video', src: "/videos/about_2.mp4" },
+  { type: 'image', src: "/images/advantage_4.jpg", durationMs: 6000 },
 ];
 
 const FADE_DURATION = 1.0; 
@@ -18,7 +23,7 @@ export function AboutVideoSlider() {
   const videoARef = useRef<HTMLVideoElement>(null);
   const videoBRef = useRef<HTMLVideoElement>(null);
   
-  // Refs for bulletproof state access in timeouts
+  // Refs for bulletproof state access in timeouts/callbacks
   const globalIndexRef = useRef(0);
   const activeLayerRef = useRef<'A' | 'B'>('A');
   const currentIndexRef = useRef(0);
@@ -33,7 +38,8 @@ export function AboutVideoSlider() {
 
   useEffect(() => {
     setIsMounted(true);
-    if (videoARef.current) {
+    const initialMedia = mediaSequence[0];
+    if (initialMedia.type === 'video' && videoARef.current) {
       videoARef.current.play().catch(e => console.error("Auto-play prevented", e));
     }
   }, []);
@@ -42,7 +48,9 @@ export function AboutVideoSlider() {
     const nextLayer = currentLayer === 'A' ? 'B' : 'A';
     const nextVideoRef = nextLayer === 'A' ? videoARef.current : videoBRef.current;
     
-    if (nextVideoRef) {
+    // Check if next media is video, and play it
+    const nextMedia = mediaSequence[nextLayer === 'A' ? currentIndexRef.current : nextIndexRef.current];
+    if (nextMedia?.type === 'video' && nextVideoRef) {
        nextVideoRef.play().catch(e => console.error("Auto-play prevented", e));
     }
     
@@ -50,8 +58,8 @@ export function AboutVideoSlider() {
     
     // Prepare the upcoming media on the layer that just finished
     setTimeout(() => {
-        globalIndexRef.current = (globalIndexRef.current + 1) % videos.length;
-        const prepIndex = (globalIndexRef.current + 1) % videos.length;
+        globalIndexRef.current = (globalIndexRef.current + 1) % mediaSequence.length;
+        const prepIndex = (globalIndexRef.current + 1) % mediaSequence.length;
         if (currentLayer === 'A') {
             setCurrentIndex(prepIndex);
         } else {
@@ -59,6 +67,20 @@ export function AboutVideoSlider() {
         }
     }, FADE_DURATION * 1000 + 500);
   }, []);
+
+  // Effect to handle image durations automatically
+  useEffect(() => {
+    // Only run this when the active layer changes
+    const currentMediaIndex = activeLayer === 'A' ? currentIndexRef.current : nextIndexRef.current;
+    const currentMedia = mediaSequence[currentMediaIndex];
+    
+    if (currentMedia.type === 'image') {
+      const timer = setTimeout(() => {
+        transitionToNext(activeLayer);
+      }, currentMedia.durationMs - (FADE_DURATION * 1000));
+      return () => clearTimeout(timer);
+    }
+  }, [activeLayer, transitionToNext]); 
 
   const handleTimeUpdate = (layer: 'A' | 'B') => {
     if (activeLayerRef.current !== layer) return;
@@ -72,20 +94,37 @@ export function AboutVideoSlider() {
   };
 
   const renderMedia = (layer: 'A' | 'B', index: number, ref: React.RefObject<HTMLVideoElement | null>) => {
-    const src = videos[index];
+    const media = mediaSequence[index];
     const isActive = activeLayer === layer;
+    
+    // Use opacity-100 for About Us so it is fully bright
     const opacityClass = isMounted && isActive ? 'opacity-100' : 'opacity-0';
+    
+    // Cinematic scale animation when active
+    const scaleClass = isActive ? 'scale-105 transition-transform duration-[10000ms] ease-out' : 'scale-100 transition-none';
 
-    return (
-      <video
-        ref={ref}
-        src={src}
-        muted
-        playsInline
-        className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 ease-in-out ${opacityClass}`}
-        onTimeUpdate={() => handleTimeUpdate(layer)}
-      />
-    );
+    if (media.type === 'video') {
+      return (
+        <video
+          ref={ref}
+          src={media.src}
+          muted
+          playsInline
+          className={`absolute inset-0 w-full h-full object-cover transition-opacity duration-1000 ease-in-out ${opacityClass}`}
+          onTimeUpdate={() => handleTimeUpdate(layer)}
+        />
+      );
+    } else {
+      return (
+        <div className={`absolute inset-0 w-full h-full transition-opacity duration-1000 ease-in-out ${opacityClass}`}>
+            <img 
+              src={media.src} 
+              alt="Background" 
+              className={`w-full h-full object-cover ${scaleClass}`}
+            />
+        </div>
+      );
+    }
   };
 
   return (

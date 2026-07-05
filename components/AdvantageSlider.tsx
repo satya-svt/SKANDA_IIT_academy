@@ -7,6 +7,7 @@ const images = [
   "/images/advantage_1.jpg",
   "/images/advantage_2.jpg",
   "/images/advantage_3.jpg",
+  "/images/advantage_4.jpg",
 ];
 
 export function AdvantageSlider() {

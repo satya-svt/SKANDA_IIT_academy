@@ -52,7 +52,7 @@ const programs = [
 
 export default function AboutUsScene() {
   return (
-    <section className="relative py-10 bg-transparent">
+    <section className="relative pt-32 pb-10 bg-transparent">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* About Us Header */}
