@@ -3,6 +3,7 @@
 import { ScrollReveal } from "@/components/react-bits/ScrollReveal";
 import { ScrollFloat } from "@/components/react-bits/ScrollFloat";
 import { Quote, BookOpen, Users, Target, Shield, Award, LineChart } from "lucide-react";
+import { AdvantageSlider } from "@/components/AdvantageSlider";
 
 const advantages = [
   { title: "Experienced IIT/Medical Faculty", desc: "Learn from teachers who have mentored 500+ successful selections.", icon: Users },
@@ -54,13 +55,7 @@ export default function VisionScene() {
             {/* Left: Illustration / Visual Element */}
             <div className="order-2 lg:order-1">
               <ScrollReveal delay={0.2}>
-                <div className="relative w-full aspect-square rounded-[2rem] overflow-hidden shadow-2xl bg-cream border border-gray-100 flex items-center justify-center">
-                  {/* Generic Placeholder for Illustration */}
-                  <div className="absolute inset-0 bg-emerald-50 animate-pulse flex flex-col items-center justify-center text-emerald-base/50">
-                    <BookOpen className="w-16 h-16 mb-4" />
-                    <span className="font-semibold tracking-widest uppercase text-sm">Illustration Placeholder</span>
-                  </div>
-                </div>
+                <AdvantageSlider />
               </ScrollReveal>
             </div>
 
