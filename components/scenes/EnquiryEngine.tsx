@@ -21,7 +21,7 @@ export default function EnquiryEngine() {
   };
 
   return (
-    <section id="enquiry" className="relative py-24 bg-white">
+    <section id="enquiry" className="relative py-24 bg-[#EAE4D9]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Top Premium Banner */}
@@ -66,7 +66,7 @@ export default function EnquiryEngine() {
             </ScrollReveal>
 
             <ScrollReveal delay={0.2}>
-              <div className="group flex items-start gap-5 p-6 rounded-2xl bg-white border border-gray-100 shadow-sm hover:shadow-md hover:border-emerald-200 transition-all duration-300">
+              <div className="group flex items-start gap-5 p-6 rounded-2xl bg-cream border border-gray-100 shadow-sm hover:shadow-md hover:border-emerald-200 transition-all duration-300">
                 <div className="w-12 h-12 rounded-xl bg-emerald-50 text-emerald-base flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform duration-300">
                   <Phone className="w-6 h-6" />
                 </div>
@@ -79,7 +79,7 @@ export default function EnquiryEngine() {
             </ScrollReveal>
 
             <ScrollReveal delay={0.3}>
-              <div className="group flex items-start gap-5 p-6 rounded-2xl bg-white border border-gray-100 shadow-sm hover:shadow-md hover:border-emerald-200 transition-all duration-300">
+              <div className="group flex items-start gap-5 p-6 rounded-2xl bg-cream border border-gray-100 shadow-sm hover:shadow-md hover:border-emerald-200 transition-all duration-300">
                 <div className="w-12 h-12 rounded-xl bg-emerald-50 text-emerald-base flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform duration-300">
                   <Mail className="w-6 h-6" />
                 </div>
@@ -92,7 +92,7 @@ export default function EnquiryEngine() {
             </ScrollReveal>
 
             <ScrollReveal delay={0.4}>
-              <div className="group flex items-start gap-5 p-6 rounded-2xl bg-white border border-gray-100 shadow-sm hover:shadow-md hover:border-emerald-200 transition-all duration-300">
+              <div className="group flex items-start gap-5 p-6 rounded-2xl bg-cream border border-gray-100 shadow-sm hover:shadow-md hover:border-emerald-200 transition-all duration-300">
                 <div className="w-12 h-12 rounded-xl bg-emerald-50 text-emerald-base flex items-center justify-center shrink-0 group-hover:scale-110 transition-transform duration-300">
                   <MapPin className="w-6 h-6" />
                 </div>
@@ -110,10 +110,10 @@ export default function EnquiryEngine() {
           {/* Right Column: Modern Form */}
           <div className="lg:col-span-7">
             <ScrollReveal delay={0.3}>
-              <div className="bg-white p-8 md:p-10 rounded-[2rem] border border-gray-100 shadow-xl relative overflow-hidden">
+              <div className="bg-cream p-8 md:p-10 rounded-[2rem] border border-gray-100 shadow-xl relative overflow-hidden">
                 
                 {formState === "success" && (
-                  <div className="absolute inset-0 z-20 flex flex-col items-center justify-center bg-white/95 backdrop-blur-md">
+                  <div className="absolute inset-0 z-20 flex flex-col items-center justify-center bg-cream/95 backdrop-blur-md">
                     <div className="w-20 h-20 rounded-full bg-emerald-50 text-emerald-base flex items-center justify-center mb-6 shadow-inner animate-bounce">
                       <CheckCircle2 className="w-10 h-10" />
                     </div>

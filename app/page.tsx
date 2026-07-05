@@ -7,7 +7,7 @@ import EnquiryEngine from "@/components/scenes/EnquiryEngine";
 
 export default function Home() {
   return (
-    <main className="relative text-gray-900 bg-[#F9FAFB] min-h-screen">
+    <main className="relative text-gray-900 bg-biscuit min-h-screen">
       <HeroSlider />
       <NavBar />
       <InspirationSection />

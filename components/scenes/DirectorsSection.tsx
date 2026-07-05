@@ -38,14 +38,14 @@ const directors = [
 
 export function DirectorsSection() {
   return (
-    <section className="py-16 bg-white w-full border-t border-gray-100">
+    <section className="py-16 bg-slate-green w-full border-t border-emerald-950">
       <div className="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
         <ScrollReveal delay={0.1}>
           <div className="text-center mb-12">
-            <h2 className="text-sm md:text-base font-bold text-gray-900 uppercase tracking-widest mb-2">
+            <h2 className="text-sm md:text-base font-bold text-emerald-100 uppercase tracking-widest mb-2">
               Our Leadership
             </h2>
-            <h3 className="text-2xl md:text-3xl font-bold text-emerald-base">
+            <h3 className="text-2xl md:text-3xl font-bold text-white">
               Board of Directors
             </h3>
           </div>
@@ -79,16 +79,16 @@ export function DirectorsSection() {
                 </div>
 
                 {/* Director Details */}
-                <h4 className="text-lg font-bold text-slate-800 mb-1">
+                <h4 className="text-lg font-bold text-white mb-1">
                   {dir.name}
                 </h4>
-                <p className="text-sm font-semibold text-slate-500 mb-2">
+                <p className="text-sm font-semibold text-emerald-200/70 mb-2">
                   {dir.degrees}
                 </p>
-                <h5 className="text-sm font-bold text-emerald-700 uppercase tracking-wide mb-2">
+                <h5 className="text-sm font-bold text-gold-warm uppercase tracking-wide mb-2">
                   {dir.designation}
                 </h5>
-                <p className="text-xs font-medium text-slate-600 bg-slate-50 px-3 py-1.5 rounded-full border border-slate-100">
+                <p className="text-xs font-medium text-emerald-100 bg-white/5 px-3 py-1.5 rounded-full border border-white/10">
                   {dir.experience}
                 </p>
               </div>

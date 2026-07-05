@@ -37,10 +37,10 @@ export default function FacultyScene() {
   const [prevIdx, currentIdx, nextIdx] = getVisibleCards();
 
   return (
-    <section id="faculty" className="relative py-24 bg-white overflow-hidden">
+    <section id="faculty" className="relative py-24 bg-biscuit overflow-hidden">
       
       {/* Split Background Effect */}
-      <div className="absolute top-0 left-0 w-full h-[60%] bg-stone-100/50 rounded-b-[4rem] z-0"></div>
+      <div className="absolute top-0 left-0 w-full h-[60%] bg-biscuit-dark/50 rounded-b-[4rem] z-0"></div>
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         
@@ -64,14 +64,14 @@ export default function FacultyScene() {
           {/* Navigation Buttons */}
           <button 
             onClick={prevSlide}
-            className="absolute left-0 z-20 p-3 rounded-full bg-white border border-gray-100 shadow-md text-emerald-base hover:bg-emerald-50 hover:scale-110 transition-all duration-300"
+            className="absolute left-0 z-20 p-3 rounded-full bg-cream border border-gray-100 shadow-md text-emerald-base hover:bg-emerald-50 hover:scale-110 transition-all duration-300"
           >
             <ChevronLeft className="w-6 h-6" />
           </button>
           
           <button 
             onClick={nextSlide}
-            className="absolute right-0 z-20 p-3 rounded-full bg-white border border-gray-100 shadow-md text-emerald-base hover:bg-emerald-50 hover:scale-110 transition-all duration-300"
+            className="absolute right-0 z-20 p-3 rounded-full bg-cream border border-gray-100 shadow-md text-emerald-base hover:bg-emerald-50 hover:scale-110 transition-all duration-300"
           >
             <ChevronRight className="w-6 h-6" />
           </button>
@@ -121,7 +121,7 @@ export default function FacultyScene() {
 
 function FacultyCard({ member, isActive = false }: { member: any, isActive?: boolean }) {
   return (
-    <div className={`w-full h-full rounded-2xl overflow-hidden bg-white border-2 flex flex-col group transition-all duration-300 ${isActive ? 'border-gold-warm shadow-xl' : 'border-gray-100 shadow-sm'}`}>
+    <div className={`w-full h-full rounded-2xl overflow-hidden bg-cream border-2 flex flex-col group transition-all duration-300 ${isActive ? 'border-gold-warm shadow-xl' : 'border-gray-100 shadow-sm'}`}>
       
       {/* Image Area */}
       <div className="h-1/2 w-full bg-emerald-50 relative overflow-hidden flex items-center justify-center">
@@ -130,13 +130,13 @@ function FacultyCard({ member, isActive = false }: { member: any, isActive?: boo
         <User className={`w-20 h-20 text-emerald-base/20 z-0 ${isActive ? 'group-hover:scale-110 transition-transform duration-500' : ''}`} />
         
         {/* Subject Badge */}
-        <div className="absolute top-4 right-4 z-20 px-3 py-1 rounded-full bg-white/90 backdrop-blur-sm text-[10px] font-bold tracking-wider uppercase text-emerald-base shadow-sm">
+        <div className="absolute top-4 right-4 z-20 px-3 py-1 rounded-full bg-cream/90 backdrop-blur-sm text-[10px] font-bold tracking-wider uppercase text-emerald-base shadow-sm">
           {member.subj}
         </div>
       </div>
 
       {/* Details Area */}
-      <div className="h-1/2 p-6 flex flex-col items-center justify-center text-center bg-white relative z-20">
+      <div className="h-1/2 p-6 flex flex-col items-center justify-center text-center bg-cream relative z-20">
         <h4 className="text-xl font-bold text-gray-900 font-[family-name:var(--font-heading)] mb-1 group-hover:text-emerald-base transition-colors duration-300">
           {member.name}
         </h4>

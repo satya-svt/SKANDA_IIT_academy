@@ -17,10 +17,15 @@
   --color-stone-50: #FAFAF9;
   --color-stone-100: #F5F5F4;
   --color-stone-900: #1C1917;
+  
+  --color-biscuit: #F7F5F0;
+  --color-biscuit-dark: #EBE7DF;
+  --color-cream: #FDFCF8;
+  --color-slate-green: #1A2E24;
 
-  --color-bg-base: #FFFFFF;
+  --color-bg-base: var(--color-biscuit);
   --color-border-subtle: #E5E7EB;
-  --color-card-bg: #FFFFFF;
+  --color-card-bg: var(--color-cream);
   --color-text-main: #1F2937;
   --color-text-muted: #6B7280;
 
@@ -45,7 +50,7 @@
 
 @layer utilities {
   .bento-card {
-    @apply bg-white border border-gray-100 rounded-2xl overflow-hidden relative shadow-sm;
+    @apply bg-cream border border-gray-100 rounded-2xl overflow-hidden relative shadow-sm;
   }
 
   .text-gold-gradient {

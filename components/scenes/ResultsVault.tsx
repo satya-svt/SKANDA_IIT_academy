@@ -43,7 +43,7 @@ export default function ResultsVault() {
         {/* Counters */}
         <div className="grid md:grid-cols-2 gap-6 max-w-4xl mx-auto mb-20">
           <ScrollReveal delay={0.2}>
-            <div className="relative p-8 rounded-2xl bg-white border border-gray-100 shadow-sm overflow-hidden group hover:-translate-y-1 transition-all duration-300">
+            <div className="relative p-8 rounded-2xl bg-cream border border-gray-100 shadow-sm overflow-hidden group hover:-translate-y-1 transition-all duration-300">
               <div className="absolute inset-0 bg-gradient-to-br from-gold-warm/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
               <div className="relative z-10 flex flex-col items-center text-center">
                 <h3 className="text-gray-500 font-semibold mb-4 text-sm uppercase tracking-widest">Senior Pass Rate</h3>
@@ -55,7 +55,7 @@ export default function ResultsVault() {
           </ScrollReveal>
           
           <ScrollReveal delay={0.4}>
-            <div className="relative p-8 rounded-2xl bg-white border border-gray-100 shadow-sm overflow-hidden group hover:-translate-y-1 transition-all duration-300">
+            <div className="relative p-8 rounded-2xl bg-cream border border-gray-100 shadow-sm overflow-hidden group hover:-translate-y-1 transition-all duration-300">
               <div className="absolute inset-0 bg-gradient-to-br from-emerald-light/5 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500"></div>
               <div className="relative z-10 flex flex-col items-center text-center">
                 <h3 className="text-gray-500 font-semibold mb-4 text-sm uppercase tracking-widest">Junior Pass Rate</h3>
@@ -78,7 +78,7 @@ export default function ResultsVault() {
         <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
           {topStudents.map((student, i) => (
             <ScrollReveal delay={0.1 * i} key={i}>
-              <div className="relative p-6 rounded-2xl bg-white border border-gray-100 shadow-sm overflow-hidden group hover:border-gold-warm/30 hover:shadow-md transition-all duration-300">
+              <div className="relative p-6 rounded-2xl bg-cream border border-gray-100 shadow-sm overflow-hidden group hover:border-gold-warm/30 hover:shadow-md transition-all duration-300">
                 
                 {/* Glow behind card content */}
                 <div className="absolute top-0 right-0 w-32 h-32 bg-gold-warm/5 rounded-full blur-2xl group-hover:bg-gold-warm/10 transition-all duration-300"></div>
@@ -86,7 +86,7 @@ export default function ResultsVault() {
                 <div className="flex items-center gap-4 relative z-10 mb-6">
                   <div className="w-16 h-16 rounded-full bg-emerald-50 border-2 border-emerald-100 overflow-hidden shrink-0">
                     {/* Placeholder for actual student photo */}
-                    <div className="w-full h-full flex items-center justify-center bg-white">
+                    <div className="w-full h-full flex items-center justify-center bg-cream">
                       <student.badge className="w-8 h-8 text-gold-warm" />
                     </div>
                   </div>

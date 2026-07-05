@@ -85,7 +85,7 @@ export default function AboutUsScene() {
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-6 mb-20">
           {aboutCards.map((card, i) => (
             <ScrollReveal delay={0.1 * i} key={i} className="h-full">
-              <div className="bg-white p-6 rounded-2xl shadow-sm ring-1 ring-gray-100 hover:shadow-md hover:ring-emerald-200 transition-all h-full flex flex-col text-center">
+              <div className="bg-cream p-6 rounded-2xl shadow-sm ring-1 ring-gray-100 hover:shadow-md hover:ring-emerald-200 transition-all h-full flex flex-col text-center">
                 <div className="w-14 h-14 rounded-xl bg-emerald-50 text-emerald-base flex items-center justify-center mx-auto mb-5">
                   <card.icon className="w-7 h-7" />
                 </div>
@@ -129,7 +129,7 @@ export default function AboutUsScene() {
         <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
           {programs.map((program, i) => (
             <ScrollReveal delay={0.1 * i} key={i} className="h-full">
-              <div className={`bg-white p-8 rounded-2xl shadow-sm transition-all h-full flex flex-col relative ${program.popular ? 'ring-2 ring-emerald-base shadow-md' : 'ring-1 ring-gray-100 hover:shadow-md hover:ring-emerald-200'}`}>
+              <div className={`bg-cream p-8 rounded-2xl shadow-sm transition-all h-full flex flex-col relative ${program.popular ? 'ring-2 ring-emerald-base shadow-md' : 'ring-1 ring-gray-100 hover:shadow-md hover:ring-emerald-200'}`}>
                 
                 {program.popular && (
                   <div className="absolute -top-3 left-1/2 -translate-x-1/2">

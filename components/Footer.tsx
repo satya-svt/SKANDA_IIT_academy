@@ -2,7 +2,21 @@
 
 import Link from "next/link";
 import Image from "next/image";
-import { Globe, Link2, MessageCircle, Share2, MapPin, Phone, Mail } from "lucide-react";
+import { MapPin, Phone, Mail } from "lucide-react";
+
+const Facebook = ({ className }: { className?: string }) => (
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}>
+    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"></path>
+  </svg>
+);
+
+const Instagram = ({ className }: { className?: string }) => (
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" className={className}>
+    <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+    <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+    <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+  </svg>
+);
 
 export function Footer() {
   return (
@@ -30,17 +44,14 @@ export function Footer() {
               Tuni's premier academy for IIT-JEE and Medical entrance preparation. We are dedicated to transforming students into confident achievers through disciplined, concept-driven education.
             </p>
             <div className="flex items-center gap-4 pt-2">
-              <a href="#" className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-emerald-100 hover:bg-gold-warm hover:text-emerald-deep transition-all duration-300">
-                <Globe className="w-5 h-5" />
+              <a href="https://www.facebook.com/share/192QRCBNpc/?mibextid=wwXIfr" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-emerald-100 hover:bg-gold-warm hover:text-emerald-deep transition-all duration-300">
+                <Facebook className="w-5 h-5" />
               </a>
-              <a href="#" className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-emerald-100 hover:bg-gold-warm hover:text-emerald-deep transition-all duration-300">
-                <MessageCircle className="w-5 h-5" />
+              <a href="https://www.instagram.com/sriskandaacademy?igsh=MXkwd2VhanJoNmtycg%3D%3D&utm_source=qr" target="_blank" rel="noopener noreferrer" className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-emerald-100 hover:bg-gold-warm hover:text-emerald-deep transition-all duration-300">
+                <Instagram className="w-5 h-5" />
               </a>
-              <a href="#" className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-emerald-100 hover:bg-gold-warm hover:text-emerald-deep transition-all duration-300">
-                <Share2 className="w-5 h-5" />
-              </a>
-              <a href="#" className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-emerald-100 hover:bg-gold-warm hover:text-emerald-deep transition-all duration-300">
-                <Link2 className="w-5 h-5" />
+              <a href="tel:9494407775" className="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center text-emerald-100 hover:bg-gold-warm hover:text-emerald-deep transition-all duration-300">
+                <Phone className="w-5 h-5" />
               </a>
             </div>
           </div>

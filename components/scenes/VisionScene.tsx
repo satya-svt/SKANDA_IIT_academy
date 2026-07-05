@@ -47,14 +47,14 @@ export default function VisionScene() {
       </section>
 
       {/* Why Choose Us Section */}
-      <section className="relative py-24 bg-white-arch">
+      <section className="relative py-24 bg-[#F2EFE9]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-2 gap-16 lg:gap-20 items-center">
             
             {/* Left: Illustration / Visual Element */}
             <div className="order-2 lg:order-1">
               <ScrollReveal delay={0.2}>
-                <div className="relative w-full aspect-square rounded-[2rem] overflow-hidden shadow-2xl bg-white border border-gray-100 flex items-center justify-center">
+                <div className="relative w-full aspect-square rounded-[2rem] overflow-hidden shadow-2xl bg-cream border border-gray-100 flex items-center justify-center">
                   {/* Generic Placeholder for Illustration */}
                   <div className="absolute inset-0 bg-emerald-50 animate-pulse flex flex-col items-center justify-center text-emerald-base/50">
                     <BookOpen className="w-16 h-16 mb-4" />
@@ -81,7 +81,7 @@ export default function VisionScene() {
               <div className="space-y-6">
                 {advantages.map((adv, i) => (
                   <ScrollReveal delay={0.2 + (i * 0.1)} key={i}>
-                    <div className="flex items-start gap-5 p-5 rounded-2xl bg-white border border-gray-100 shadow-sm hover:shadow-md hover:-translate-y-1 hover:border-emerald-200 transition-all duration-300 group">
+                    <div className="flex items-start gap-5 p-5 rounded-2xl bg-cream border border-gray-100 shadow-sm hover:shadow-md hover:-translate-y-1 hover:border-emerald-200 transition-all duration-300 group">
                       <div className="w-12 h-12 rounded-xl bg-emerald-50 text-emerald-base flex items-center justify-center shrink-0 group-hover:scale-110 group-hover:bg-emerald-base group-hover:text-white transition-all duration-300">
                         <adv.icon className="w-6 h-6" />
                       </div>
