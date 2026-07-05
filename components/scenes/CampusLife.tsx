@@ -30,11 +30,16 @@ const events: EventItem[] = [
     ]
   },
   {
-    title: "Science & Innovation Fair",
+    title: "Workshops & Training Activities",
     desc: "Encouraging young minds to present their innovative models and scientific projects to industry experts.",
     date: "January 20, 2027",
     img: "https://picsum.photos/id/1020/800/600?grayscale",
     align: "right",
+    mediaSequence: [
+      { type: 'video', src: "/videos/workshop_1.mp4" },
+      { type: 'video', src: "/videos/workshop_2.mp4" },
+      { type: 'image', src: "/images/workshop_3.jpg", durationMs: 6000 },
+    ]
   },
   {
     title: "Cultural Fest 2027",
@@ -80,7 +85,7 @@ export default function CampusLife() {
                   <div className="absolute inset-0 bg-gray-800 animate-pulse"></div>
                   
                   {evt.mediaSequence ? (
-                    <div className="absolute inset-0 w-full h-full mix-blend-luminosity hover:mix-blend-normal opacity-80 group-hover:opacity-100 transition-all duration-700 ease-in-out">
+                    <div className="absolute inset-0 w-full h-full opacity-80 group-hover:opacity-100 transition-all duration-700 ease-in-out">
                       <EventsMediaSlider sequence={evt.mediaSequence} />
                     </div>
                   ) : (
@@ -88,7 +93,7 @@ export default function CampusLife() {
                       src={evt.img}
                       alt={evt.title}
                       fill
-                      className="object-cover group-hover:scale-105 transition-transform duration-700 ease-in-out mix-blend-luminosity hover:mix-blend-normal opacity-80 group-hover:opacity-100"
+                      className="object-cover group-hover:scale-105 transition-transform duration-700 ease-in-out opacity-80 group-hover:opacity-100"
                     />
                   )}
                   
