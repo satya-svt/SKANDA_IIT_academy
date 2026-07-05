@@ -21,7 +21,7 @@ export default function EnquiryEngine() {
   };
 
   return (
-    <section id="enquiry" className="relative py-24 bg-[#EAE4D9]">
+    <section id="enquiry" className="relative py-24 bg-[#FAF9F6]">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         
         {/* Top Premium Banner */}
