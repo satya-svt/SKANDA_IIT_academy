@@ -47,7 +47,7 @@ export default function VisionScene() {
       </section>
 
       {/* Why Choose Us Section */}
-      <section className="relative py-24" style={{ backgroundColor: '#FAF9F6' }}>
+      <section className="relative py-24" style={{ backgroundColor: '#F8F0E3' }}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-2 gap-16 lg:gap-20 items-center">
             
