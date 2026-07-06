@@ -7,8 +7,8 @@ type MediaItem =
   | { type: 'image'; src: string; durationMs: number };
 
 const mediaSequence: MediaItem[] = [
-  { type: 'video', src: "/videos/about_2.mp4" },
-  { type: 'video', src: "/videos/about_1.mp4" },
+  { type: 'image', src: "/images/about_2_frame.jpg", durationMs: 6000 },
+  { type: 'image', src: "/images/about_1_frame.jpg", durationMs: 6000 },
   { type: 'image', src: "/images/advantage_4.jpg", durationMs: 6000 },
 ];
 
