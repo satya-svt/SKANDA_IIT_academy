@@ -42,11 +42,16 @@ const events: EventItem[] = [
     ]
   },
   {
-    title: "Cultural Fest 2027",
+    title: "Culturals & Fests",
     desc: "A vibrant platform uncovering hidden talents in music, dance, public speaking, and fine arts.",
     date: "February 10, 2027",
     img: "https://picsum.photos/id/1011/800/600?grayscale",
     align: "left",
+    mediaSequence: [
+      { type: 'video', src: "/videos/culture_1.mp4" },
+      { type: 'video', src: "/videos/culture_2.mp4" },
+      { type: 'video', src: "/videos/culture_3.mp4" },
+    ]
   },
 ];
 
