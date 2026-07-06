@@ -51,6 +51,9 @@ const events: EventItem[] = [
       { type: 'video', src: "/videos/culture_1.mp4" },
       { type: 'video', src: "/videos/culture_2.mp4" },
       { type: 'video', src: "/videos/culture_3.mp4" },
+      { type: 'video', src: "/videos/culture_4.mp4" },
+      { type: 'video', src: "/videos/culture_5.mp4" },
+      { type: 'video', src: "/videos/culture_6.mp4" },
     ]
   },
 ];
@@ -121,12 +124,6 @@ export default function CampusLife() {
                     {evt.desc}
                   </p>
                   
-                  <div>
-                    <button className="flex items-center gap-2 text-white font-medium hover:text-emerald-base transition-colors group/btn">
-                      Read More
-                      <ArrowRight className="w-4 h-4 group-hover/btn:translate-x-1 transition-transform" />
-                    </button>
-                  </div>
                 </div>
 
               </div>

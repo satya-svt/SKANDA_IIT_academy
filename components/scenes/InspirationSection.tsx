@@ -4,6 +4,13 @@ import { ScrollReveal } from "@/components/react-bits/ScrollReveal";
 import Image from "next/image";
 import { Quote } from "lucide-react";
 
+import { EventsMediaSlider, MediaItem } from "@/components/EventsMediaSlider";
+
+const inspirationMedia: MediaItem[] = [
+  { type: 'image', src: "/images/founder.png", durationMs: 5000 },
+  { type: 'video', src: "/videos/jadarapu_compressed.mp4" }
+];
+
 export function InspirationSection() {
   return (
     <section className="py-24 bg-stone-50 relative overflow-hidden -mt-10">
@@ -48,13 +55,8 @@ export function InspirationSection() {
           {/* Right: Image */}
           <div className="order-1 lg:order-2 flex justify-center lg:justify-end">
             <ScrollReveal delay={0.5}>
-              <div className="relative w-72 h-72 md:w-96 md:h-96 rounded-3xl overflow-hidden shadow-2xl ring-1 ring-black/5 transform hover:scale-[1.02] transition-transform duration-500">
-                <Image 
-                  src="/images/founder.png" 
-                  alt="Inspiration of Sri Skanda" 
-                  fill 
-                  className="object-cover" 
-                />
+              <div className="relative w-72 h-72 md:w-96 md:h-96 rounded-3xl overflow-hidden shadow-2xl ring-1 ring-black/5 transform hover:scale-[1.02] transition-transform duration-500 group">
+                <EventsMediaSlider sequence={inspirationMedia} />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/40 to-transparent"></div>
               </div>
             </ScrollReveal>
