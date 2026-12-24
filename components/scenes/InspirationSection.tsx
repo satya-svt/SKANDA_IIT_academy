@@ -14,13 +14,13 @@ const inspirationMedia: MediaItem[] = [
 export function InspirationSection() {
   return (
     <section className="py-24 bg-stone-50 relative overflow-hidden -mt-10">
-      
+
       {/* Decorative background subtle pattern */}
       <div className="absolute inset-0 pointer-events-none opacity-[0.03]" style={{ backgroundImage: 'radial-gradient(circle at 2px 2px, black 1px, transparent 0)', backgroundSize: '40px 40px' }}></div>
-      
+
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
         <div className="grid lg:grid-cols-2 gap-16 lg:gap-24 items-center">
-          
+
           {/* Left: Text Content */}
           <div className="order-2 lg:order-1">
             <ScrollReveal delay={0.2}>
@@ -31,8 +31,8 @@ export function InspirationSection() {
 
             <ScrollReveal delay={0.3}>
               <h3 className="text-3xl md:text-4xl lg:text-5xl font-[family-name:var(--font-heading)] font-bold text-gray-900 mb-8 leading-tight">
-                శ్రీమతి జడరపు <br />
-                <span className="text-emerald-base">లక్ష్మీ సితారామమ్మ గారు</span>
+                శ్రీమతి ఇసరపు<br />
+                <span className="text-emerald-base">లక్ష్మీ సీతారామ గారు</span>
               </h3>
             </ScrollReveal>
 
