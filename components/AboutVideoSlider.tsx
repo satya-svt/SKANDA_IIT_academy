@@ -9,7 +9,6 @@ type MediaItem =
 const mediaSequence: MediaItem[] = [
   { type: 'image', src: "/images/about_2_frame.jpg", durationMs: 6000 },
   { type: 'image', src: "/images/about_1_frame.jpg", durationMs: 6000 },
-  { type: 'image', src: "/images/advantage_4.jpg", durationMs: 6000 },
 ];
 
 const FADE_DURATION = 1.0; 
