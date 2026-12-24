@@ -12,11 +12,12 @@ interface FacultyMember {
   exp: string;
   subj: string;
   image: string;
+  objectPosition?: string;
 }
 
 // Consolidated data for the carousels
 const adminMembers: FacultyMember[] = [
-  { name: "U. Venkata Ramayya", role: "Chairman & Principal", exp: "23 Years", subj: "Sanskrit", image: "/images/faculty/u-venkata-ramayya.jpg" },
+  { name: "U. Venkata Ramayya", role: "Chairman & Principal", exp: "23 Years", subj: "Sanskrit", image: "/images/faculty/u-venkata-ramayya.jpg", objectPosition: "50% 20%" },
   { name: "Esarapu Swamy", role: "Secretary", exp: "10 Years", subj: "Corporate", image: "/images/faculty/esarapu-swamy.jpg" },
   { name: "N. Padda Raju", role: "Admin. Gen. Manager", exp: "18 Years", subj: "Corporate", image: "/images/faculty/n-padda-raju.jpg" },
   { name: "G. Lovaraju", role: "Administrative Officer", exp: "10 Years", subj: "Safety", image: "/images/faculty/g-lovaraju.jpg" },
@@ -220,6 +221,7 @@ function FacultyCard({ member, isActive = false }: { member: FacultyMember; isAc
           alt={member.name}
           fill
           sizes="(max-width: 768px) 256px, 320px"
+          style={member.objectPosition ? { objectPosition: member.objectPosition } : undefined}
           className={`object-cover object-top z-0 transition-transform duration-500 ${isActive ? 'group-hover:scale-105' : ''}`}
         />
         <div className={`absolute inset-0 bg-gradient-to-t ${isActive ? 'from-emerald-deep/40' : 'from-gray-900/35'} via-transparent to-transparent z-10 pointer-events-none`}></div>
