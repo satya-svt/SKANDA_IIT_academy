@@ -1,13 +1,8 @@
 import { NextRequest } from "next/server";
-import { createClient } from "@supabase/supabase-js";
 import { Resend } from "resend";
+import { getSupabase } from "@/lib/supabase";
 
-const supabase = createClient(
-  process.env.NEXT_PUBLIC_SUPABASE_URL!,
-  process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!
-);
-
-const resend = new Resend(process.env.RESEND_API_KEY!);
+export const dynamic = "force-dynamic";
 
 export async function POST(request: NextRequest) {
   try {
@@ -32,6 +27,7 @@ export async function POST(request: NextRequest) {
     }
 
     // Insert into Supabase
+    const supabase = getSupabase();
     const { error: dbError } = await supabase.from("enquiries").insert([
       {
         student_name: studentName,
@@ -51,10 +47,12 @@ export async function POST(request: NextRequest) {
     }
 
     // Send email notification via Resend
-    try {
-      await resend.emails.send({
-        from: "Sri Skanda Academy <onboarding@resend.dev>",
-        to: [process.env.NOTIFICATION_EMAIL!],
+    if (process.env.RESEND_API_KEY && process.env.NOTIFICATION_EMAIL) {
+      try {
+        const resend = new Resend(process.env.RESEND_API_KEY);
+        await resend.emails.send({
+          from: "Sri Skanda Academy <onboarding@resend.dev>",
+          to: [process.env.NOTIFICATION_EMAIL],
         subject: `New Admission Enquiry: ${studentName} — ${course}`,
         html: `
           <div style="font-family: Arial, sans-serif; max-width: 600px; margin: 0 auto; background: #003318; color: #FAFAF8; padding: 32px; border-radius: 12px;">
@@ -96,9 +94,10 @@ export async function POST(request: NextRequest) {
           </div>
         `,
       });
-    } catch (emailError) {
-      // Log but don't fail the request if email fails
-      console.error("Email notification failed:", emailError);
+      } catch (emailError) {
+        // Log but don't fail the request if email fails
+        console.error("Email notification failed:", emailError);
+      }
     }
 
     return Response.json(
