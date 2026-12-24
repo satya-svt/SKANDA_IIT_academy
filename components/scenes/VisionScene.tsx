@@ -19,7 +19,7 @@ export default function VisionScene() {
       <section id="vision" className="relative py-24 bg-gradient-to-br from-emerald-deep via-emerald-950 to-[#05100B] overflow-hidden">
         {/* Subtle Decorative Pattern and Glowing Orbs */}
         <div className="absolute inset-0 opacity-[0.05]" style={{ backgroundImage: 'radial-gradient(circle at 2px 2px, white 1px, transparent 0)', backgroundSize: '48px 48px' }}></div>
-        
+
         {/* Floating Glowing Orbs */}
         <div className="absolute top-0 right-0 w-[500px] h-[500px] bg-gold-warm opacity-10 rounded-full blur-[150px] -translate-y-1/3 translate-x-1/3 pointer-events-none mix-blend-screen animate-pulse duration-[10000ms]"></div>
         <div className="absolute bottom-0 left-0 w-[600px] h-[600px] bg-emerald-light opacity-15 rounded-full blur-[150px] translate-y-1/3 -translate-x-1/3 pointer-events-none mix-blend-screen"></div>
@@ -31,7 +31,7 @@ export default function VisionScene() {
 
           <ScrollReveal delay={0.3}>
             <h2 className="text-xl md:text-2xl lg:text-3xl font-[family-name:var(--font-heading)] font-semibold text-white leading-relaxed md:leading-loose mb-10 tracking-wide drop-shadow-sm">
-              శ్రీ హర్ష - శ్రీ స్కాండ లో ప్రతి విద్యార్థి ఒక అమూల్య రత్నం అని మేము నమ్ముతున్నాం. సరైన మార్గదర్శకత్వం, ప్రోత్సాహం, మరియు ప్రేమతో నిండిన వాతావరణం ఉంటే, ప్రతి విద్యార్థి తన కలను విజయాలుగా మార్చుగలరు.
+              శ్రీ హర్ష - శ్రీ స్కంధ లో ప్రతి విధ్యార్ధి ఒక అమూల్య రత్నం అని మేము నమ్ముతున్నాం. సరైన మార్గదర్శకత్వం, ప్రోత్సాహం, మరియు ప్రేమతో నిండిన వాతావరణం ఉంటే, ప్రతి విధ్యార్ధి తన కలను విజయాలుగా మార్చుగలరు.
             </h2>
           </ScrollReveal>
 
@@ -51,7 +51,7 @@ export default function VisionScene() {
       <section className="relative py-24" style={{ backgroundColor: '#F8F0E3' }}>
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-2 gap-16 lg:gap-20 items-center">
-            
+
             {/* Left: Illustration / Visual Element */}
             <div className="order-2 lg:order-1">
               <ScrollReveal delay={0.2}>
