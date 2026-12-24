@@ -9,7 +9,7 @@ const directors = [
     degrees: "M.Com., M.A., B.Ed",
     designation: "Chairman & Principal",
     experience: "23 Years Excellence in Sanskrit",
-    image: "https://picsum.photos/id/1011/400/400", // Placeholder
+    image: "/images/directors/u-venkata-ramayya.jpg",
     ringColor: "border-green-600",
     dotColor: "bg-green-600",
     bgGradient: "from-green-600/20 to-transparent",
@@ -19,7 +19,7 @@ const directors = [
     degrees: "M.Tech (Thermal)",
     designation: "Secretary & Correspondent",
     experience: "10 Years Excellence in Physics",
-    image: "https://picsum.photos/id/1012/400/400", // Placeholder
+    image: "/images/directors/esarapu-swamy.jpg",
     ringColor: "border-yellow-500",
     dotColor: "bg-yellow-500",
     bgGradient: "from-yellow-500/20 to-transparent",
@@ -29,7 +29,7 @@ const directors = [
     degrees: "M.A (Litt)",
     designation: "Administrative Gen. Manager",
     experience: "18 Years Excellence in Corporate Sector",
-    image: "https://picsum.photos/id/1013/400/400", // Placeholder
+    image: "/images/directors/n-padda-raju.jpg",
     ringColor: "border-orange-500",
     dotColor: "bg-orange-500",
     bgGradient: "from-orange-500/20 to-transparent",
@@ -66,8 +66,9 @@ export function DirectorsSection() {
                       <Image 
                         src={dir.image} 
                         alt={dir.name} 
-                        fill 
-                        className="object-cover"
+                        fill
+                        sizes="(max-width: 768px) 192px, 224px"
+                        className="object-cover object-top"
                       />
                     </div>
                   </div>
