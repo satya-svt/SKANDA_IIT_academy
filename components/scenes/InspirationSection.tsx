@@ -32,7 +32,7 @@ export function InspirationSection() {
             <ScrollReveal delay={0.3}>
               <h3 className="text-3xl md:text-4xl lg:text-5xl font-[family-name:var(--font-heading)] font-bold text-gray-900 mb-8 leading-tight">
                 శ్రీమతి ఇసరపు<br />
-                <span className="text-emerald-base">లక్ష్మీ సీతారామ గారు</span>
+                <span className="text-emerald-base">లక్ష్మీ సీతారామయ్య గారు</span>
               </h3>
             </ScrollReveal>
 
