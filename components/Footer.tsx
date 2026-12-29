@@ -116,7 +116,7 @@ export function Footer() {
                 <div className="flex items-center gap-3">
                   <WhatsApp className="w-5 h-5 text-gold-warm shrink-0" />
                   <a href="https://wa.me/919494407776" target="_blank" rel="noopener noreferrer" className="hover:text-gold-light transition-colors">
-                    +91 94944 07775<span className="text-[10px] uppercase tracking-widest text-emerald-50/50 ml-1">(WhatsApp)</span>
+                    +91 94944 37775<span className="text-[10px] uppercase tracking-widest text-emerald-50/50 ml-1">(WhatsApp)</span>
                   </a>
                 </div>
               </li>
